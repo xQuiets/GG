@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Guess\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Guess\\Guess_fixed.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Guess_fixed.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B06DDA67-048C-444D-BF8D-9A1ACC6DFBAE}|Guess.vcxproj|D:\\Guess\\Guess.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B06DDA67-048C-444D-BF8D-9A1ACC6DFBAE}|Guess.vcxproj|solutionrelative:Guess.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0438\\Guess_the_number (2).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 310,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Guess_fixed.cpp",
+              "DocumentMoniker": "D:\\Guess\\Guess_fixed.cpp",
+              "RelativeDocumentMoniker": "Guess_fixed.cpp",
+              "ToolTip": "D:\\Guess\\Guess_fixed.cpp",
+              "RelativeToolTip": "Guess_fixed.cpp",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAuwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-24T08:30:59.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Guess_the_number (2).cpp",
+              "DocumentMoniker": "D:\\\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0438\\Guess_the_number (2).cpp",
+              "RelativeDocumentMoniker": "..\\\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0438\\Guess_the_number (2).cpp",
+              "ToolTip": "D:\\\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0438\\Guess_the_number (2).cpp",
+              "RelativeToolTip": "..\\\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0438\\Guess_the_number (2).cpp",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-24T08:27:54.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Guess.cpp",
+              "DocumentMoniker": "D:\\Guess\\Guess.cpp",
+              "RelativeDocumentMoniker": "Guess.cpp",
+              "ToolTip": "D:\\Guess\\Guess.cpp",
+              "RelativeToolTip": "Guess.cpp",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-24T08:27:22.36Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 238,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
